@@ -413,6 +413,33 @@ section {
   line-height: 1.7;
 }
 
+/* ── Sister site link (Dear Creature Healing) ── */
+.sister-link {
+  color: var(--white-soft);
+  font-size: 0.95rem;
+  margin: 1rem 0 2rem;
+}
+
+.sister-link a {
+  color: var(--gold-light);
+  text-decoration: underline;
+  text-decoration-color: rgba(201,168,76,0.45);
+  text-underline-offset: 0.25em;
+  transition: all var(--transition);
+}
+
+.sister-link a:hover { text-decoration-color: var(--gold-light); }
+
+.offering-card .sister-link {
+  font-size: 0.95rem;
+  margin: 0.75rem 0 1.5rem;
+}
+
+.sister-link--list {
+  margin: 0 0 0.6rem;
+  padding-left: 0.45rem;
+}
+
 /* ── Art preview ── */
 .art-preview {
   background: var(--deep-night);
